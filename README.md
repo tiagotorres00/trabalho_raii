@@ -1,7 +1,5 @@
 # RAII em C++ e gerenciamento determinístico de recursos em Java
 
-Trabalho da disciplina Conceitos de Linguagens de Programação.
-
 Integrante: Tiago Torres
 
 O programa recebe uma lista de arquivos de texto pela linha de comando e mostra, para cada um, a quantidade de linhas, palavras e caracteres, além dos totais dos arquivos processados com sucesso. Foi implementado duas vezes, uma em C++ (usando RAII) e outra em Java (usando try-with-resources), para comparar como cada linguagem garante a liberação dos arquivos.
